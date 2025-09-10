@@ -7,10 +7,12 @@ const Home = ({ form }) => {
       <p>This is the best place to share your thoughts and ideas.</p>
 
       {form.map((el, index) => (
-        <div key={index} className="post">
-          <h2>{el.title}</h2>
-          <p>{el.content}</p>
-        </div>
+        <Link to={"/post/" + index}>
+          <div key={index} className="post">
+            <h2>{el.title}</h2>
+            <p>{el.content}</p>
+          </div>{" "}
+        </Link>
       ))}
 
       <Link to="/form">
